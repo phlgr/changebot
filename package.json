@@ -8,6 +8,6 @@
 	},
 	"devDependencies": {
 		"@biomejs/biome": "2.6.10",
-		"knip": "6.51.0"
+		"knip": "6.51.1"
 	}
 }
